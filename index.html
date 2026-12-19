@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#702bda"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Gizemli Ada"><title>Gizemli Ada | Cenk’in 15 Bölümlük Macerası</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/cenk-192.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="app">
+ <div id="gameFrame">
+  <canvas id="game" width="960" height="540" aria-label="Gizemli Ada - Cenk macera platform oyunu"></canvas>
+  <div id="hud" class="hidden"><div class="hud-pill"><span id="worldName">Gökkuşağı Çayırı</span> <span id="stageLabel">1 / 15</span></div><div class="hud-pill"><span>ALTIN <b id="coinLabel">0</b></span><span>CAN <b id="lifeLabel">3</b></span></div><button id="pauseBtn" class="icon-button" aria-label="Duraklat">Ⅱ</button></div>
+  <div id="controls" class="hidden" aria-label="Dokunmatik oyun kontrolleri">
+    <div class="move-cluster" role="group" aria-label="Yön tuşları">
+      <button id="leftBtn" class="game-control direction-control" type="button" aria-label="Sola git">
+        <svg class="control-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M34 11a5 5 0 0 0-7 0L8 29a4 4 0 0 0 0 6l19 18a5 5 0 0 0 8-4v-8h18a5 5 0 0 0 5-5v-8a5 5 0 0 0-5-5H35v-8a5 5 0 0 0-1-4Z"/></svg>
+        <span class="control-caption">SOL</span>
+      </button>
+      <button id="rightBtn" class="game-control direction-control" type="button" aria-label="Sağa git">
+        <svg class="control-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M30 11a5 5 0 0 1 7 0l19 18a4 4 0 0 1 0 6L37 53a5 5 0 0 1-8-4v-8H11a5 5 0 0 1-5-5v-8a5 5 0 0 1 5-5h18v-8a5 5 0 0 1 1-4Z"/></svg>
+        <span class="control-caption">SAĞ</span>
+      </button>
+    </div>
+    <button id="jumpBtn" class="game-control jump-control" type="button" aria-label="Zıpla">
+      <svg class="control-icon jump-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M29 7a4 4 0 0 1 6 0l22 24a4 4 0 0 1-3 7H42v14a5 5 0 0 1-5 5H27a5 5 0 0 1-5-5V38H10a4 4 0 0 1-3-7L29 7Z"/></svg>
+      <span class="control-caption">ZIPLA!</span>
+    </button>
+   </div>
+  <div id="toast" role="status"></div>
+  <div id="menu" class="screen"><div class="menu-sparkle">✦　✧　✦</div><img class="logo-emblem" src="icons/cenk-192.png" alt="Cenk - Gizemli Ada kahramanı"><div class="eyebrow">CENK İLE TROPİK ADA MACERASI</div><h1><span>GİZEMLİ</span><small>ADA</small></h1><div class="ribbon">CENK • 5 RENKLİ DÜNYA • 15 BÖLÜM</div><div class="action-row"><button class="primary" id="startBtn">▶ CENK İLE OYNA</button><button class="secondary" id="levelsBtn">BÖLÜMLER</button></div><div class="hint">Ekranı yatay çevir • Yön oklarıyla ilerle • Turuncu okla zıpla</div><div class="pills"><span>Renkli dünyalar</span><span>Altınlar</span><span>Sevimli düşmanlar</span></div></div>
+  <div id="levelScreen" class="screen hidden"><h2>GİZEMLİ ADA HARİTASI</h2><p>Cenk ile taş kapıya ulaş ve yeni bölümlerin kilidini aç!</p><div id="levelGrid"></div><button class="secondary back" id="backBtn">← ANA MENÜ</button></div>
+  <div id="dialog" class="screen hidden"><div class="dialog-card"><div id="dialogIcon" class="bigicon">★</div><h2 id="dialogTitle">Harika!</h2><p id="dialogText"></p><div class="action-row"><button class="primary" id="dialogMain">DEVAM ET</button><button class="secondary" id="dialogOther">BÖLÜMLER</button></div></div></div>
+  <div id="rotate"><strong>Telefonunu yatay çevir</strong><span>Cenk ile Gizemli Ada yatay ekranda daha güzel!</span></div>
+ </div>
+</div><script src="game.js"></script><script>if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});</script></body></html>
