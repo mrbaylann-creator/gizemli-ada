@@ -1,0 +1,14 @@
+GİZEMLİ ADA — CENK'İN MACERASI (ULTIMATE)
+
+Oynanış: 20 bölüm, 4 dünya, 6 farklı hayvan, hareketli platformlar, kontrol noktaları, altınlar, kalpler, puan, zıplama ve dokunmatik kontroller.
+
+YAYINLAMA — GitHub Pages:
+1. ZIP'ten çıkan dosyaların tamamını gizemli-ada deponuzun ana dizinine yükleyin (ZIP dosyasını değil, içindeki dosyaları).
+2. Eski index.html dahil eşleşen dosyaların güncellenmesini onaylayın.
+3. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Adres (kullanıcı adınız mrbaylann-creator ise): https://mrbaylann-creator.github.io/gizemli-ada/
+5. iPhone Safari'de açıp Paylaş > Ana Ekrana Ekle ile uygulama gibi kullanın. Yatay ekran önerilir.
+
+Alternatif: Gizemli_Ada_Cenk_Tek_Dosya.html dosyasını index.html olarak yeniden adlandırıp tek başına deponuza yükleyebilirsiniz; web oyunu çalışır fakat PWA manifest ve çevrimdışı önbellek için ZIP içeriğini kullanmak daha iyidir.
+
+Not: Bu yüksek kaliteli 2.5D tasarımdır; gerçek 3D oyun motoru veya native APK değildir. iPhone Safari üzerinde fiziksel cihazla test yapılmamıştır.
